@@ -1,4 +1,7 @@
-# ☢️ Hazard Broadcast Studio (HBS)
+<p align="center">
+  <img src="hbs-logo.png" alt="Hazard Broadcast Studio" width="750">
+</p>
+
 
 ### A modern, Linux-first broadcasting studio built on OBS Studio.
 
@@ -44,7 +47,27 @@ Application source code and downloadable builds are not currently available. Pub
 
 ## Screenshots
 
-Screenshots of the current development build will be added here.
+### Main Interface
+![HBS Main Interface](main-interface.png)
+
+### Performance & Diagnostics
+![Performance and Diagnostics](diagnostics.png)
+
+### Native Multistreaming
+![Multistreaming Settings](multistreaming.png)
+
+### Custom Theme Editor
+![Appearance Settings](appearance.png)
+
+### Blue Theme
+![Blue Theme](blue-theme.png)
+
+### Application Audio Capture
+![Source Selection](source-selection.png)
+
+### General Settings
+![General Settings](general-settings.png)
+
 
 ## Development Roadmap
 
